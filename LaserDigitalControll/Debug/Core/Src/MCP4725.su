@@ -1,0 +1,4 @@
+../Core/Src/MCP4725.c:8:9:MCP4725_Init	32	static
+../Core/Src/MCP4725.c:20:10:MCP4725_SetVoltage	32	static
+../Core/Src/MCP4725.c:46:10:MCP4725_Reset	24	static
+../Core/Src/MCP4725.c:58:9:MCP4725_IsConnected	16	static

@@ -1,0 +1,5 @@
+../Core/Src/updateDisplay.c:11:7:getCurrent	1
+../Core/Src/updateDisplay.c:28:7:getTemperature	2
+../Core/Src/updateDisplay.c:53:6:temperatureToString	2
+../Core/Src/updateDisplay.c:72:6:currentToString	3
+../Core/Src/updateDisplay.c:103:6:updateDisplay	1

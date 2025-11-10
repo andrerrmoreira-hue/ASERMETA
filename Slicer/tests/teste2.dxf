@@ -1,0 +1,636 @@
+  999
+ASCII Drawing Interchange Format (DXF AutoCAD® file)
+  999
+Creator: OptiBPM 5.0
+  999
+Filter: OPTIWAVE DXF Export Filter 2.0
+  999
+File: teste2.dxf
+  999
+Time: Monday, July 28, 2025   20:01:09
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1009
+  9
+$EXTMIN
+  10
+0.000
+  20
+0.000
+  30
+0.000
+  9
+$EXTMAX
+  10
+100.000
+  20
+100.000
+  30
+0.000
+  9
+$LIMMIN
+  10
+0.000
+  20
+0.000
+  9
+$LIMMAX
+  10
+100.000
+  20
+100.000
+  9
+$LUNITS
+  70
+13
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LTYPE
+  70
+2
+  0
+LTYPE
+  2
+CONTINUOUS
+  70
+0
+  3
+Solid Line
+  72
+65
+  73
+0
+  40
+0.000
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+  70
+1
+  0
+LAYER
+  2
+Layer1
+  70
+0
+  62
+1
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+TABLE
+  2
+VIEW
+  70
+0
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+30.000
+  20
+15.000
+  0
+VERTEX
+  8
+Layer1
+  10
+32.328
+  20
+15.087
+  0
+VERTEX
+  8
+Layer1
+  10
+33.793
+  20
+15.231
+  0
+VERTEX
+  8
+Layer1
+  10
+35.517
+  20
+15.491
+  0
+VERTEX
+  8
+Layer1
+  10
+37.155
+  20
+15.830
+  0
+VERTEX
+  8
+Layer1
+  10
+38.793
+  20
+16.263
+  0
+VERTEX
+  8
+Layer1
+  10
+40.345
+  20
+16.762
+  0
+VERTEX
+  8
+Layer1
+  10
+41.897
+  20
+17.353
+  0
+VERTEX
+  8
+Layer1
+  10
+43.362
+  20
+18.001
+  0
+VERTEX
+  8
+Layer1
+  10
+44.828
+  20
+18.742
+  0
+VERTEX
+  8
+Layer1
+  10
+46.207
+  20
+19.531
+  0
+VERTEX
+  8
+Layer1
+  10
+47.500
+  20
+20.360
+  0
+VERTEX
+  8
+Layer1
+  10
+48.793
+  20
+21.282
+  0
+VERTEX
+  8
+Layer1
+  10
+50.000
+  20
+22.238
+  0
+VERTEX
+  8
+Layer1
+  10
+51.121
+  20
+23.218
+  0
+VERTEX
+  8
+Layer1
+  10
+55.648
+  20
+27.045
+  0
+VERTEX
+  8
+Layer1
+  10
+56.559
+  20
+27.692
+  0
+VERTEX
+  8
+Layer1
+  10
+58.493
+  20
+28.950
+  0
+VERTEX
+  8
+Layer1
+  10
+60.200
+  20
+29.937
+  0
+VERTEX
+  8
+Layer1
+  10
+62.021
+  20
+30.876
+  0
+VERTEX
+  8
+Layer1
+  10
+63.955
+  20
+31.752
+  0
+VERTEX
+  8
+Layer1
+  10
+65.890
+  20
+32.512
+  0
+VERTEX
+  8
+Layer1
+  10
+67.938
+  20
+33.197
+  0
+VERTEX
+  8
+Layer1
+  10
+69.986
+  20
+33.766
+  0
+VERTEX
+  8
+Layer1
+  10
+72.148
+  20
+34.246
+  0
+VERTEX
+  8
+Layer1
+  10
+74.310
+  20
+34.606
+  0
+VERTEX
+  8
+Layer1
+  10
+76.472
+  20
+34.849
+  0
+VERTEX
+  8
+Layer1
+  10
+78.634
+  20
+34.977
+  0
+VERTEX
+  8
+Layer1
+  10
+80.000
+  20
+35.000
+  0
+VERTEX
+  8
+Layer1
+  10
+80.000
+  20
+25.000
+  0
+VERTEX
+  8
+Layer1
+  10
+78.966
+  20
+24.983
+  0
+VERTEX
+  8
+Layer1
+  10
+77.328
+  20
+24.886
+  0
+VERTEX
+  8
+Layer1
+  10
+75.690
+  20
+24.701
+  0
+VERTEX
+  8
+Layer1
+  10
+74.052
+  20
+24.429
+  0
+VERTEX
+  8
+Layer1
+  10
+72.414
+  20
+24.065
+  0
+VERTEX
+  8
+Layer1
+  10
+70.862
+  20
+23.634
+  0
+VERTEX
+  8
+Layer1
+  10
+69.310
+  20
+23.115
+  0
+VERTEX
+  8
+Layer1
+  10
+67.845
+  20
+22.539
+  0
+VERTEX
+  8
+Layer1
+  10
+66.379
+  20
+21.875
+  0
+VERTEX
+  8
+Layer1
+  10
+65.000
+  20
+21.165
+  0
+VERTEX
+  8
+Layer1
+  10
+63.707
+  20
+20.416
+  0
+VERTEX
+  8
+Layer1
+  10
+62.241
+  20
+19.464
+  0
+VERTEX
+  8
+Layer1
+  10
+61.552
+  20
+18.973
+  0
+VERTEX
+  8
+Layer1
+  10
+57.879
+  20
+15.848
+  0
+VERTEX
+  8
+Layer1
+  10
+56.400
+  20
+14.555
+  0
+VERTEX
+  8
+Layer1
+  10
+54.807
+  20
+13.293
+  0
+VERTEX
+  8
+Layer1
+  10
+53.100
+  20
+12.075
+  0
+VERTEX
+  8
+Layer1
+  10
+51.393
+  20
+10.981
+  0
+VERTEX
+  8
+Layer1
+  10
+49.572
+  20
+9.939
+  0
+VERTEX
+  8
+Layer1
+  10
+47.638
+  20
+8.961
+  0
+VERTEX
+  8
+Layer1
+  10
+45.703
+  20
+8.106
+  0
+VERTEX
+  8
+Layer1
+  10
+43.655
+  20
+7.326
+  0
+VERTEX
+  8
+Layer1
+  10
+41.607
+  20
+6.667
+  0
+VERTEX
+  8
+Layer1
+  10
+39.445
+  20
+6.096
+  0
+VERTEX
+  8
+Layer1
+  10
+37.283
+  20
+5.648
+  0
+VERTEX
+  8
+Layer1
+  10
+35.007
+  20
+5.305
+  0
+VERTEX
+  8
+Layer1
+  10
+33.072
+  20
+5.115
+  0
+VERTEX
+  8
+Layer1
+  10
+30.000
+  20
+5.000
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5.000
+  20
+15.000
+  0
+VERTEX
+  8
+Layer1
+  10
+30.000
+  20
+15.000
+  0
+VERTEX
+  8
+Layer1
+  10
+30.000
+  20
+5.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5.000
+  20
+5.000
+  0
+SEQEND
+  0
+ENDSEC
+  0
+EOF

@@ -1,0 +1,5 @@
+../Core/Src/updateDisplay.c:11:7:getCurrent	24	static
+../Core/Src/updateDisplay.c:28:7:getTemperature	64	static
+../Core/Src/updateDisplay.c:53:6:temperatureToString	32	static
+../Core/Src/updateDisplay.c:72:6:currentToString	32	static
+../Core/Src/updateDisplay.c:103:6:updateDisplay	24	static

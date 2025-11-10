@@ -1,0 +1,15 @@
+{
+    "files.associations": {
+        "stdlib.h": "c",
+        "slice.h": "c",
+        "stdbool.h": "c",
+        "indexpolymanagement.h": "c",
+        "visualization.h": "c",
+        "memmorymanagement.h": "c",
+        "connection.h": "c",
+        "mergepolygon.h": "c",
+        "stdio.h": "c",
+        "polygontypes.h": "c"
+    },
+    "makefile.configureOnOpen": false
+}

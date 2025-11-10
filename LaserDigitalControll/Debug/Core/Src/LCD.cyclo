@@ -1,0 +1,11 @@
+../Core/Src/LCD.c:14:13:fallingEdge	1
+../Core/Src/LCD.c:22:13:send4Bits	1
+../Core/Src/LCD.c:32:13:sendCommand	1
+../Core/Src/LCD.c:39:13:sendData	1
+../Core/Src/LCD.c:45:6:clearLCD	1
+../Core/Src/LCD.c:50:6:putLCD	1
+../Core/Src/LCD.c:54:6:writeLCD	2
+../Core/Src/LCD.c:60:6:initLCD	1
+../Core/Src/LCD.c:90:6:setCursor	2
+../Core/Src/LCD.c:103:6:cursorOn	1
+../Core/Src/LCD.c:107:6:blinkOn	1

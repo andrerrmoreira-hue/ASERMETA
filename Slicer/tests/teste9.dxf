@@ -1,0 +1,2682 @@
+  999
+ASCII Drawing Interchange Format (DXF AutoCAD® file)
+  999
+Creator: OptiBPM 5.0
+  999
+Filter: OPTIWAVE DXF Export Filter 2.0
+  999
+File: teste9.dxf
+  999
+Time: Tuesday, November 04, 2025   16:33:54
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1009
+  9
+$EXTMIN
+  10
+0.000
+  20
+0.000
+  30
+0.000
+  9
+$EXTMAX
+  10
+7000.000
+  20
+18000.000
+  30
+0.000
+  9
+$LIMMIN
+  10
+0.000
+  20
+0.000
+  9
+$LIMMAX
+  10
+7000.000
+  20
+18000.000
+  9
+$LUNITS
+  70
+13
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LTYPE
+  70
+2
+  0
+LTYPE
+  2
+CONTINUOUS
+  70
+0
+  3
+Solid Line
+  72
+65
+  73
+0
+  40
+0.000
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+  70
+1
+  0
+LAYER
+  2
+Layer1
+  70
+0
+  62
+1
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+TABLE
+  2
+VIEW
+  70
+0
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5741.000
+  20
+-465.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5853.000
+  20
+-465.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5853.000
+  20
+-475.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5741.000
+  20
+-475.000
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5418.450
+  20
+-595.800
+  0
+VERTEX
+  8
+Layer1
+  10
+5418.450
+  20
+-345.800
+  0
+VERTEX
+  8
+Layer1
+  10
+5428.450
+  20
+-345.800
+  0
+VERTEX
+  8
+Layer1
+  10
+5428.450
+  20
+-595.800
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5398.450
+  20
+-596.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5398.450
+  20
+-346.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5408.450
+  20
+-346.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5408.450
+  20
+-596.100
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5378.250
+  20
+-595.800
+  0
+VERTEX
+  8
+Layer1
+  10
+5378.250
+  20
+-345.800
+  0
+VERTEX
+  8
+Layer1
+  10
+5388.250
+  20
+-345.800
+  0
+VERTEX
+  8
+Layer1
+  10
+5388.250
+  20
+-595.800
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5358.250
+  20
+-596.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5358.250
+  20
+-346.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5368.250
+  20
+-346.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5368.250
+  20
+-596.100
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5338.050
+  20
+-596.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5338.050
+  20
+-346.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5348.050
+  20
+-346.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5348.050
+  20
+-596.250
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5318.050
+  20
+-596.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5318.050
+  20
+-346.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5328.050
+  20
+-346.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5328.050
+  20
+-596.250
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5297.700
+  20
+-596.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5297.700
+  20
+-346.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5307.700
+  20
+-346.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5307.700
+  20
+-596.100
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5277.700
+  20
+-596.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5277.700
+  20
+-346.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5287.700
+  20
+-346.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5287.700
+  20
+-596.100
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5257.500
+  20
+-596.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5257.500
+  20
+-346.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5267.500
+  20
+-346.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5267.500
+  20
+-596.250
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5440.000
+  20
+-345.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5740.000
+  20
+-465.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5740.000
+  20
+-475.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5440.000
+  20
+-595.000
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5237.500
+  20
+-596.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5237.500
+  20
+-346.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5247.500
+  20
+-346.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5247.500
+  20
+-596.250
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+4977.500
+  20
+-346.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5227.500
+  20
+-346.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5227.500
+  20
+-596.250
+  0
+VERTEX
+  8
+Layer1
+  10
+4977.500
+  20
+-596.250
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5881.000
+  20
+-3905.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5993.000
+  20
+-3905.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5993.000
+  20
+-3915.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5881.000
+  20
+-3915.000
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5558.450
+  20
+-4035.800
+  0
+VERTEX
+  8
+Layer1
+  10
+5558.450
+  20
+-3785.800
+  0
+VERTEX
+  8
+Layer1
+  10
+5568.450
+  20
+-3785.800
+  0
+VERTEX
+  8
+Layer1
+  10
+5568.450
+  20
+-4035.800
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5538.450
+  20
+-4036.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5538.450
+  20
+-3786.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5548.450
+  20
+-3786.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5548.450
+  20
+-4036.100
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5518.250
+  20
+-4035.800
+  0
+VERTEX
+  8
+Layer1
+  10
+5518.250
+  20
+-3785.800
+  0
+VERTEX
+  8
+Layer1
+  10
+5528.250
+  20
+-3785.800
+  0
+VERTEX
+  8
+Layer1
+  10
+5528.250
+  20
+-4035.800
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5498.250
+  20
+-4036.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5498.250
+  20
+-3786.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5508.250
+  20
+-3786.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5508.250
+  20
+-4036.100
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5478.050
+  20
+-4036.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5478.050
+  20
+-3786.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5488.050
+  20
+-3786.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5488.050
+  20
+-4036.250
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5458.050
+  20
+-4036.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5458.050
+  20
+-3786.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5468.050
+  20
+-3786.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5468.050
+  20
+-4036.250
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5437.700
+  20
+-4036.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5437.700
+  20
+-3786.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5447.700
+  20
+-3786.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5447.700
+  20
+-4036.100
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5417.700
+  20
+-4036.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5417.700
+  20
+-3786.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5427.700
+  20
+-3786.100
+  0
+VERTEX
+  8
+Layer1
+  10
+5427.700
+  20
+-4036.100
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5397.500
+  20
+-4036.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5397.500
+  20
+-3786.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5407.500
+  20
+-3786.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5407.500
+  20
+-4036.250
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5580.000
+  20
+-3785.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5880.000
+  20
+-3905.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5880.000
+  20
+-3915.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5580.000
+  20
+-4035.000
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5377.500
+  20
+-4036.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5377.500
+  20
+-3786.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5387.500
+  20
+-3786.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5387.500
+  20
+-4036.250
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5117.500
+  20
+-3786.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5367.500
+  20
+-3786.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5367.500
+  20
+-4036.250
+  0
+VERTEX
+  8
+Layer1
+  10
+5117.500
+  20
+-4036.250
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-541.550
+  20
+5294.200
+  0
+VERTEX
+  8
+Layer1
+  10
+-541.550
+  20
+5544.200
+  0
+VERTEX
+  8
+Layer1
+  10
+-531.550
+  20
+5544.200
+  0
+VERTEX
+  8
+Layer1
+  10
+-531.550
+  20
+5294.200
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-561.550
+  20
+5293.900
+  0
+VERTEX
+  8
+Layer1
+  10
+-561.550
+  20
+5543.900
+  0
+VERTEX
+  8
+Layer1
+  10
+-551.550
+  20
+5543.900
+  0
+VERTEX
+  8
+Layer1
+  10
+-551.550
+  20
+5293.900
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-581.750
+  20
+5294.200
+  0
+VERTEX
+  8
+Layer1
+  10
+-581.750
+  20
+5544.200
+  0
+VERTEX
+  8
+Layer1
+  10
+-571.750
+  20
+5544.200
+  0
+VERTEX
+  8
+Layer1
+  10
+-571.750
+  20
+5294.200
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-601.750
+  20
+5293.900
+  0
+VERTEX
+  8
+Layer1
+  10
+-601.750
+  20
+5543.900
+  0
+VERTEX
+  8
+Layer1
+  10
+-591.750
+  20
+5543.900
+  0
+VERTEX
+  8
+Layer1
+  10
+-591.750
+  20
+5293.900
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-621.950
+  20
+5293.750
+  0
+VERTEX
+  8
+Layer1
+  10
+-621.950
+  20
+5543.750
+  0
+VERTEX
+  8
+Layer1
+  10
+-611.950
+  20
+5543.750
+  0
+VERTEX
+  8
+Layer1
+  10
+-611.950
+  20
+5293.750
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-641.950
+  20
+5293.750
+  0
+VERTEX
+  8
+Layer1
+  10
+-641.950
+  20
+5543.750
+  0
+VERTEX
+  8
+Layer1
+  10
+-631.950
+  20
+5543.750
+  0
+VERTEX
+  8
+Layer1
+  10
+-631.950
+  20
+5293.750
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-662.300
+  20
+5293.900
+  0
+VERTEX
+  8
+Layer1
+  10
+-662.300
+  20
+5543.900
+  0
+VERTEX
+  8
+Layer1
+  10
+-652.300
+  20
+5543.900
+  0
+VERTEX
+  8
+Layer1
+  10
+-652.300
+  20
+5293.900
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-682.300
+  20
+5293.900
+  0
+VERTEX
+  8
+Layer1
+  10
+-682.300
+  20
+5543.900
+  0
+VERTEX
+  8
+Layer1
+  10
+-672.300
+  20
+5543.900
+  0
+VERTEX
+  8
+Layer1
+  10
+-672.300
+  20
+5293.900
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-702.500
+  20
+5293.750
+  0
+VERTEX
+  8
+Layer1
+  10
+-702.500
+  20
+5543.750
+  0
+VERTEX
+  8
+Layer1
+  10
+-692.500
+  20
+5543.750
+  0
+VERTEX
+  8
+Layer1
+  10
+-692.500
+  20
+5293.750
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-722.500
+  20
+5293.750
+  0
+VERTEX
+  8
+Layer1
+  10
+-722.500
+  20
+5543.750
+  0
+VERTEX
+  8
+Layer1
+  10
+-712.500
+  20
+5543.750
+  0
+VERTEX
+  8
+Layer1
+  10
+-712.500
+  20
+5293.750
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-982.500
+  20
+5543.750
+  0
+VERTEX
+  8
+Layer1
+  10
+-732.500
+  20
+5543.750
+  0
+VERTEX
+  8
+Layer1
+  10
+-732.500
+  20
+5293.750
+  0
+VERTEX
+  8
+Layer1
+  10
+-982.500
+  20
+5293.750
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-433.000
+  20
+5730.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-433.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-431.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-431.000
+  20
+5730.000
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-437.000
+  20
+5730.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-437.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-435.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-435.000
+  20
+5730.000
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-441.000
+  20
+5730.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-441.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-439.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-439.000
+  20
+5730.000
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-445.000
+  20
+5730.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-445.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-443.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-443.000
+  20
+5730.000
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-449.000
+  20
+5730.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-449.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-447.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-447.000
+  20
+5730.000
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-453.000
+  20
+5730.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-453.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-451.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-451.000
+  20
+5730.000
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-457.000
+  20
+5730.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-457.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-455.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-455.000
+  20
+5730.000
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-461.000
+  20
+5730.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-461.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-459.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-459.000
+  20
+5730.000
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-465.000
+  20
+5730.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-465.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-463.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-463.000
+  20
+5730.000
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-469.000
+  20
+5730.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-469.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-467.000
+  20
+5780.000
+  0
+VERTEX
+  8
+Layer1
+  10
+-467.000
+  20
+5730.000
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+-520.000
+  20
+5780.200
+  0
+VERTEX
+  8
+Layer1
+  10
+-470.000
+  20
+5780.200
+  0
+VERTEX
+  8
+Layer1
+  10
+-470.000
+  20
+5730.200
+  0
+VERTEX
+  8
+Layer1
+  10
+-520.000
+  20
+5730.200
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5711.000
+  20
+6595.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5823.000
+  20
+6595.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5823.000
+  20
+6585.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5711.000
+  20
+6585.000
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5388.450
+  20
+6464.200
+  0
+VERTEX
+  8
+Layer1
+  10
+5388.450
+  20
+6714.200
+  0
+VERTEX
+  8
+Layer1
+  10
+5398.450
+  20
+6714.200
+  0
+VERTEX
+  8
+Layer1
+  10
+5398.450
+  20
+6464.200
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5368.450
+  20
+6463.900
+  0
+VERTEX
+  8
+Layer1
+  10
+5368.450
+  20
+6713.900
+  0
+VERTEX
+  8
+Layer1
+  10
+5378.450
+  20
+6713.900
+  0
+VERTEX
+  8
+Layer1
+  10
+5378.450
+  20
+6463.900
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5348.250
+  20
+6464.200
+  0
+VERTEX
+  8
+Layer1
+  10
+5348.250
+  20
+6714.200
+  0
+VERTEX
+  8
+Layer1
+  10
+5358.250
+  20
+6714.200
+  0
+VERTEX
+  8
+Layer1
+  10
+5358.250
+  20
+6464.200
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5328.250
+  20
+6463.900
+  0
+VERTEX
+  8
+Layer1
+  10
+5328.250
+  20
+6713.900
+  0
+VERTEX
+  8
+Layer1
+  10
+5338.250
+  20
+6713.900
+  0
+VERTEX
+  8
+Layer1
+  10
+5338.250
+  20
+6463.900
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5308.050
+  20
+6463.750
+  0
+VERTEX
+  8
+Layer1
+  10
+5308.050
+  20
+6713.750
+  0
+VERTEX
+  8
+Layer1
+  10
+5318.050
+  20
+6713.750
+  0
+VERTEX
+  8
+Layer1
+  10
+5318.050
+  20
+6463.750
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5288.050
+  20
+6463.750
+  0
+VERTEX
+  8
+Layer1
+  10
+5288.050
+  20
+6713.750
+  0
+VERTEX
+  8
+Layer1
+  10
+5298.050
+  20
+6713.750
+  0
+VERTEX
+  8
+Layer1
+  10
+5298.050
+  20
+6463.750
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5267.700
+  20
+6463.900
+  0
+VERTEX
+  8
+Layer1
+  10
+5267.700
+  20
+6713.900
+  0
+VERTEX
+  8
+Layer1
+  10
+5277.700
+  20
+6713.900
+  0
+VERTEX
+  8
+Layer1
+  10
+5277.700
+  20
+6463.900
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5247.700
+  20
+6463.900
+  0
+VERTEX
+  8
+Layer1
+  10
+5247.700
+  20
+6713.900
+  0
+VERTEX
+  8
+Layer1
+  10
+5257.700
+  20
+6713.900
+  0
+VERTEX
+  8
+Layer1
+  10
+5257.700
+  20
+6463.900
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5227.500
+  20
+6463.750
+  0
+VERTEX
+  8
+Layer1
+  10
+5227.500
+  20
+6713.750
+  0
+VERTEX
+  8
+Layer1
+  10
+5237.500
+  20
+6713.750
+  0
+VERTEX
+  8
+Layer1
+  10
+5237.500
+  20
+6463.750
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5410.000
+  20
+6715.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5710.000
+  20
+6595.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5710.000
+  20
+6585.000
+  0
+VERTEX
+  8
+Layer1
+  10
+5410.000
+  20
+6465.000
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+5207.500
+  20
+6463.750
+  0
+VERTEX
+  8
+Layer1
+  10
+5207.500
+  20
+6713.750
+  0
+VERTEX
+  8
+Layer1
+  10
+5217.500
+  20
+6713.750
+  0
+VERTEX
+  8
+Layer1
+  10
+5217.500
+  20
+6463.750
+  0
+SEQEND
+  0
+POLYLINE
+  8
+Layer1
+  66
+1
+  70
+1
+  0
+VERTEX
+  8
+Layer1
+  10
+4947.500
+  20
+6713.750
+  0
+VERTEX
+  8
+Layer1
+  10
+5197.500
+  20
+6713.750
+  0
+VERTEX
+  8
+Layer1
+  10
+5197.500
+  20
+6463.750
+  0
+VERTEX
+  8
+Layer1
+  10
+4947.500
+  20
+6463.750
+  0
+SEQEND
+  0
+ENDSEC
+  0
+EOF

@@ -1,0 +1,2 @@
+../Core/Src/uart.c:6:13:ParseCommand	16	static
+../Core/Src/uart.c:19:6:USB_ReceiveCMD	192	static

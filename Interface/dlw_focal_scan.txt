@@ -1,0 +1,1119 @@
+#curve_0.0_0000
+#p1=(-8.000, 5.0)
+#p2=(-8.000, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.736016
+-8.000,5.000
+LASER_ON
+-8.000,5.000
+-8.000,3.000
+LASER_OFF
+
+#curve_0.0_0001
+#p1=(-7.800, 5.0)
+#p2=(-7.800, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.736094
+-7.800,5.000
+LASER_ON
+-7.800,5.000
+-7.800,3.000
+LASER_OFF
+
+#curve_0.0_0002
+#p1=(-7.600, 5.0)
+#p2=(-7.600, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.736172
+-7.600,5.000
+LASER_ON
+-7.600,5.000
+-7.600,3.000
+LASER_OFF
+
+#curve_0.0_0003
+#p1=(-7.400, 5.0)
+#p2=(-7.400, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.736250
+-7.400,5.000
+LASER_ON
+-7.400,5.000
+-7.400,3.000
+LASER_OFF
+
+#curve_0.0_0004
+#p1=(-7.200, 5.0)
+#p2=(-7.200, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.736328
+-7.200,5.000
+LASER_ON
+-7.200,5.000
+-7.200,3.000
+LASER_OFF
+
+#curve_0.0_0005
+#p1=(-7.000, 5.0)
+#p2=(-7.000, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.736406
+-7.000,5.000
+LASER_ON
+-7.000,5.000
+-7.000,3.000
+LASER_OFF
+
+#curve_0.0_0006
+#p1=(-6.800, 5.0)
+#p2=(-6.800, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.736484
+-6.800,5.000
+LASER_ON
+-6.800,5.000
+-6.800,3.000
+LASER_OFF
+
+#curve_0.0_0007
+#p1=(-6.600, 5.0)
+#p2=(-6.600, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.736562
+-6.600,5.000
+LASER_ON
+-6.600,5.000
+-6.600,3.000
+LASER_OFF
+
+#curve_0.0_0008
+#p1=(-6.400, 5.0)
+#p2=(-6.400, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.736640
+-6.400,5.000
+LASER_ON
+-6.400,5.000
+-6.400,3.000
+LASER_OFF
+
+#curve_0.0_0009
+#p1=(-6.200, 5.0)
+#p2=(-6.200, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.736718
+-6.200,5.000
+LASER_ON
+-6.200,5.000
+-6.200,3.000
+LASER_OFF
+
+#curve_0.0_0010
+#p1=(-6.000, 5.0)
+#p2=(-6.000, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.736796
+-6.000,5.000
+LASER_ON
+-6.000,5.000
+-6.000,3.000
+LASER_OFF
+
+#curve_0.0_0011
+#p1=(-5.800, 5.0)
+#p2=(-5.800, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.736874
+-5.800,5.000
+LASER_ON
+-5.800,5.000
+-5.800,3.000
+LASER_OFF
+
+#curve_0.0_0012
+#p1=(-5.600, 5.0)
+#p2=(-5.600, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.736952
+-5.600,5.000
+LASER_ON
+-5.600,5.000
+-5.600,3.000
+LASER_OFF
+
+#curve_0.0_0013
+#p1=(-5.400, 5.0)
+#p2=(-5.400, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.737030
+-5.400,5.000
+LASER_ON
+-5.400,5.000
+-5.400,3.000
+LASER_OFF
+
+#curve_0.0_0014
+#p1=(-5.200, 5.0)
+#p2=(-5.200, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.737108
+-5.200,5.000
+LASER_ON
+-5.200,5.000
+-5.200,3.000
+LASER_OFF
+
+#curve_0.0_0015
+#p1=(-5.000, 5.0)
+#p2=(-5.000, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.737186
+-5.000,5.000
+LASER_ON
+-5.000,5.000
+-5.000,3.000
+LASER_OFF
+
+#curve_0.0_0016
+#p1=(-4.800, 5.0)
+#p2=(-4.800, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.737264
+-4.800,5.000
+LASER_ON
+-4.800,5.000
+-4.800,3.000
+LASER_OFF
+
+#curve_0.0_0017
+#p1=(-4.600, 5.0)
+#p2=(-4.600, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.737342
+-4.600,5.000
+LASER_ON
+-4.600,5.000
+-4.600,3.000
+LASER_OFF
+
+#curve_0.0_0018
+#p1=(-4.400, 5.0)
+#p2=(-4.400, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.737420
+-4.400,5.000
+LASER_ON
+-4.400,5.000
+-4.400,3.000
+LASER_OFF
+
+#curve_0.0_0019
+#p1=(-4.200, 5.0)
+#p2=(-4.200, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.737498
+-4.200,5.000
+LASER_ON
+-4.200,5.000
+-4.200,3.000
+LASER_OFF
+
+#curve_0.0_0020
+#p1=(-4.000, 5.0)
+#p2=(-4.000, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.737576
+-4.000,5.000
+LASER_ON
+-4.000,5.000
+-4.000,3.000
+LASER_OFF
+
+#curve_0.0_0021
+#p1=(-3.800, 5.0)
+#p2=(-3.800, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.737654
+-3.800,5.000
+LASER_ON
+-3.800,5.000
+-3.800,3.000
+LASER_OFF
+
+#curve_0.0_0022
+#p1=(-3.600, 5.0)
+#p2=(-3.600, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.737732
+-3.600,5.000
+LASER_ON
+-3.600,5.000
+-3.600,3.000
+LASER_OFF
+
+#curve_0.0_0023
+#p1=(-3.400, 5.0)
+#p2=(-3.400, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.737810
+-3.400,5.000
+LASER_ON
+-3.400,5.000
+-3.400,3.000
+LASER_OFF
+
+#curve_0.0_0024
+#p1=(-3.200, 5.0)
+#p2=(-3.200, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.737888
+-3.200,5.000
+LASER_ON
+-3.200,5.000
+-3.200,3.000
+LASER_OFF
+
+#curve_0.0_0025
+#p1=(-3.000, 5.0)
+#p2=(-3.000, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.737966
+-3.000,5.000
+LASER_ON
+-3.000,5.000
+-3.000,3.000
+LASER_OFF
+
+#curve_0.0_0026
+#p1=(-2.800, 5.0)
+#p2=(-2.800, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.738044
+-2.800,5.000
+LASER_ON
+-2.800,5.000
+-2.800,3.000
+LASER_OFF
+
+#curve_0.0_0027
+#p1=(-2.600, 5.0)
+#p2=(-2.600, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.738122
+-2.600,5.000
+LASER_ON
+-2.600,5.000
+-2.600,3.000
+LASER_OFF
+
+#curve_0.0_0028
+#p1=(-2.400, 5.0)
+#p2=(-2.400, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.738200
+-2.400,5.000
+LASER_ON
+-2.400,5.000
+-2.400,3.000
+LASER_OFF
+
+#curve_0.0_0029
+#p1=(-2.200, 5.0)
+#p2=(-2.200, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.738278
+-2.200,5.000
+LASER_ON
+-2.200,5.000
+-2.200,3.000
+LASER_OFF
+
+#curve_0.0_0030
+#p1=(-2.000, 5.0)
+#p2=(-2.000, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.738356
+-2.000,5.000
+LASER_ON
+-2.000,5.000
+-2.000,3.000
+LASER_OFF
+
+#curve_0.0_0031
+#p1=(-1.800, 5.0)
+#p2=(-1.800, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.738434
+-1.800,5.000
+LASER_ON
+-1.800,5.000
+-1.800,3.000
+LASER_OFF
+
+#curve_0.0_0032
+#p1=(-1.600, 5.0)
+#p2=(-1.600, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.738512
+-1.600,5.000
+LASER_ON
+-1.600,5.000
+-1.600,3.000
+LASER_OFF
+
+#curve_0.0_0033
+#p1=(-1.400, 5.0)
+#p2=(-1.400, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.738590
+-1.400,5.000
+LASER_ON
+-1.400,5.000
+-1.400,3.000
+LASER_OFF
+
+#curve_0.0_0034
+#p1=(-1.200, 5.0)
+#p2=(-1.200, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.738668
+-1.200,5.000
+LASER_ON
+-1.200,5.000
+-1.200,3.000
+LASER_OFF
+
+#curve_0.0_0035
+#p1=(-1.000, 5.0)
+#p2=(-1.000, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.738746
+-1.000,5.000
+LASER_ON
+-1.000,5.000
+-1.000,3.000
+LASER_OFF
+
+#curve_0.0_0036
+#p1=(-0.800, 5.0)
+#p2=(-0.800, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.738824
+-0.800,5.000
+LASER_ON
+-0.800,5.000
+-0.800,3.000
+LASER_OFF
+
+#curve_0.0_0037
+#p1=(-0.600, 5.0)
+#p2=(-0.600, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.738902
+-0.600,5.000
+LASER_ON
+-0.600,5.000
+-0.600,3.000
+LASER_OFF
+
+#curve_0.0_0038
+#p1=(-0.400, 5.0)
+#p2=(-0.400, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.738980
+-0.400,5.000
+LASER_ON
+-0.400,5.000
+-0.400,3.000
+LASER_OFF
+
+#curve_0.0_0039
+#p1=(-0.200, 5.0)
+#p2=(-0.200, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.739058
+-0.200,5.000
+LASER_ON
+-0.200,5.000
+-0.200,3.000
+LASER_OFF
+
+#curve_0.0_0040
+#p1=(0.000, 5.0)
+#p2=(0.000, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.739136
+0.000,5.000
+LASER_ON
+0.000,5.000
+0.000,3.000
+LASER_OFF
+
+#curve_0.0_0041
+#p1=(0.200, 5.0)
+#p2=(0.200, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.739214
+0.200,5.000
+LASER_ON
+0.200,5.000
+0.200,3.000
+LASER_OFF
+
+#curve_0.0_0042
+#p1=(0.400, 5.0)
+#p2=(0.400, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.739292
+0.400,5.000
+LASER_ON
+0.400,5.000
+0.400,3.000
+LASER_OFF
+
+#curve_0.0_0043
+#p1=(0.600, 5.0)
+#p2=(0.600, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.739370
+0.600,5.000
+LASER_ON
+0.600,5.000
+0.600,3.000
+LASER_OFF
+
+#curve_0.0_0044
+#p1=(0.800, 5.0)
+#p2=(0.800, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.739448
+0.800,5.000
+LASER_ON
+0.800,5.000
+0.800,3.000
+LASER_OFF
+
+#curve_0.0_0045
+#p1=(1.000, 5.0)
+#p2=(1.000, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.739526
+1.000,5.000
+LASER_ON
+1.000,5.000
+1.000,3.000
+LASER_OFF
+
+#curve_0.0_0046
+#p1=(1.200, 5.0)
+#p2=(1.200, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.739604
+1.200,5.000
+LASER_ON
+1.200,5.000
+1.200,3.000
+LASER_OFF
+
+#curve_0.0_0047
+#p1=(1.400, 5.0)
+#p2=(1.400, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.739682
+1.400,5.000
+LASER_ON
+1.400,5.000
+1.400,3.000
+LASER_OFF
+
+#curve_0.0_0048
+#p1=(1.600, 5.0)
+#p2=(1.600, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.739760
+1.600,5.000
+LASER_ON
+1.600,5.000
+1.600,3.000
+LASER_OFF
+
+#curve_0.0_0049
+#p1=(1.800, 5.0)
+#p2=(1.800, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.739838
+1.800,5.000
+LASER_ON
+1.800,5.000
+1.800,3.000
+LASER_OFF
+
+#curve_0.0_0050
+#p1=(2.000, 5.0)
+#p2=(2.000, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.739916
+2.000,5.000
+LASER_ON
+2.000,5.000
+2.000,3.000
+LASER_OFF
+
+#curve_0.0_0051
+#p1=(2.200, 5.0)
+#p2=(2.200, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.739994
+2.200,5.000
+LASER_ON
+2.200,5.000
+2.200,3.000
+LASER_OFF
+
+#curve_0.0_0052
+#p1=(2.400, 5.0)
+#p2=(2.400, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.740072
+2.400,5.000
+LASER_ON
+2.400,5.000
+2.400,3.000
+LASER_OFF
+
+#curve_0.0_0053
+#p1=(2.600, 5.0)
+#p2=(2.600, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.740150
+2.600,5.000
+LASER_ON
+2.600,5.000
+2.600,3.000
+LASER_OFF
+
+#curve_0.0_0054
+#p1=(2.800, 5.0)
+#p2=(2.800, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.740228
+2.800,5.000
+LASER_ON
+2.800,5.000
+2.800,3.000
+LASER_OFF
+
+#curve_0.0_0055
+#p1=(3.000, 5.0)
+#p2=(3.000, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.740306
+3.000,5.000
+LASER_ON
+3.000,5.000
+3.000,3.000
+LASER_OFF
+
+#curve_0.0_0056
+#p1=(3.200, 5.0)
+#p2=(3.200, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.740384
+3.200,5.000
+LASER_ON
+3.200,5.000
+3.200,3.000
+LASER_OFF
+
+#curve_0.0_0057
+#p1=(3.400, 5.0)
+#p2=(3.400, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.740462
+3.400,5.000
+LASER_ON
+3.400,5.000
+3.400,3.000
+LASER_OFF
+
+#curve_0.0_0058
+#p1=(3.600, 5.0)
+#p2=(3.600, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.740540
+3.600,5.000
+LASER_ON
+3.600,5.000
+3.600,3.000
+LASER_OFF
+
+#curve_0.0_0059
+#p1=(3.800, 5.0)
+#p2=(3.800, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.740618
+3.800,5.000
+LASER_ON
+3.800,5.000
+3.800,3.000
+LASER_OFF
+
+#curve_0.0_0060
+#p1=(4.000, 5.0)
+#p2=(4.000, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.740696
+4.000,5.000
+LASER_ON
+4.000,5.000
+4.000,3.000
+LASER_OFF
+
+#curve_0.0_0061
+#p1=(4.200, 5.0)
+#p2=(4.200, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.740774
+4.200,5.000
+LASER_ON
+4.200,5.000
+4.200,3.000
+LASER_OFF
+
+#curve_0.0_0062
+#p1=(4.400, 5.0)
+#p2=(4.400, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.740852
+4.400,5.000
+LASER_ON
+4.400,5.000
+4.400,3.000
+LASER_OFF
+
+#curve_0.0_0063
+#p1=(4.600, 5.0)
+#p2=(4.600, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.740930
+4.600,5.000
+LASER_ON
+4.600,5.000
+4.600,3.000
+LASER_OFF
+
+#curve_0.0_0064
+#p1=(4.800, 5.0)
+#p2=(4.800, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.741008
+4.800,5.000
+LASER_ON
+4.800,5.000
+4.800,3.000
+LASER_OFF
+
+#curve_0.0_0065
+#p1=(5.000, 5.0)
+#p2=(5.000, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.741086
+5.000,5.000
+LASER_ON
+5.000,5.000
+5.000,3.000
+LASER_OFF
+
+#curve_0.0_0066
+#p1=(5.200, 5.0)
+#p2=(5.200, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.741164
+5.200,5.000
+LASER_ON
+5.200,5.000
+5.200,3.000
+LASER_OFF
+
+#curve_0.0_0067
+#p1=(5.400, 5.0)
+#p2=(5.400, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.741242
+5.400,5.000
+LASER_ON
+5.400,5.000
+5.400,3.000
+LASER_OFF
+
+#curve_0.0_0068
+#p1=(5.600, 5.0)
+#p2=(5.600, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.741320
+5.600,5.000
+LASER_ON
+5.600,5.000
+5.600,3.000
+LASER_OFF
+
+#curve_0.0_0069
+#p1=(5.800, 5.0)
+#p2=(5.800, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.741398
+5.800,5.000
+LASER_ON
+5.800,5.000
+5.800,3.000
+LASER_OFF
+
+#curve_0.0_0070
+#p1=(6.000, 5.0)
+#p2=(6.000, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.741476
+6.000,5.000
+LASER_ON
+6.000,5.000
+6.000,3.000
+LASER_OFF
+
+#curve_0.0_0071
+#p1=(6.200, 5.0)
+#p2=(6.200, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.741554
+6.200,5.000
+LASER_ON
+6.200,5.000
+6.200,3.000
+LASER_OFF
+
+#curve_0.0_0072
+#p1=(6.400, 5.0)
+#p2=(6.400, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.741632
+6.400,5.000
+LASER_ON
+6.400,5.000
+6.400,3.000
+LASER_OFF
+
+#curve_0.0_0073
+#p1=(6.600, 5.0)
+#p2=(6.600, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.741710
+6.600,5.000
+LASER_ON
+6.600,5.000
+6.600,3.000
+LASER_OFF
+
+#curve_0.0_0074
+#p1=(6.800, 5.0)
+#p2=(6.800, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.741788
+6.800,5.000
+LASER_ON
+6.800,5.000
+6.800,3.000
+LASER_OFF
+
+#curve_0.0_0075
+#p1=(7.000, 5.0)
+#p2=(7.000, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.741866
+7.000,5.000
+LASER_ON
+7.000,5.000
+7.000,3.000
+LASER_OFF
+
+#curve_0.0_0076
+#p1=(7.200, 5.0)
+#p2=(7.200, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.741944
+7.200,5.000
+LASER_ON
+7.200,5.000
+7.200,3.000
+LASER_OFF
+
+#curve_0.0_0077
+#p1=(7.400, 5.0)
+#p2=(7.400, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.742022
+7.400,5.000
+LASER_ON
+7.400,5.000
+7.400,3.000
+LASER_OFF
+
+#curve_0.0_0078
+#p1=(7.600, 5.0)
+#p2=(7.600, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.742100
+7.600,5.000
+LASER_ON
+7.600,5.000
+7.600,3.000
+LASER_OFF
+
+#curve_0.0_0079
+#p1=(7.800, 5.0)
+#p2=(7.800, 3.0)
+#points=2
+#curvature=0.0
+#speed=1.0
+#units=mm
+#height=0.742178
+7.800,5.000
+LASER_ON
+7.800,5.000
+7.800,3.000
+LASER_OFF

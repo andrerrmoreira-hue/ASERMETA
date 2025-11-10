@@ -1,0 +1,31 @@
+{
+    "rectangle": {
+        "width": 2.0,
+        "thickness": 2.0,
+        "start_x": -1.0,
+        "start_y": -1.0,
+        "height": 4.9,
+        "speed": 1.0
+    },
+    "line": {
+        "start_x": -8.0,
+        "start_y": -4.0,
+        "end_x": 0.0,
+        "end_y": -3.0,
+        "start_z": 1.625,
+        "end_z": 1.625,
+        "speed": 0.3,
+        "Lcurrent": 23.0
+    },
+    "curve": {
+        "start_x": 0.0,
+        "start_y": 0.0,
+        "end_x": 8.0,
+        "end_y": 8.0,
+        "start_z": 0.25,
+        "end_z": 0.25,
+        "speed": 20.0,
+        "curvature": 0.5,
+        "numberOfPoints": 200.0
+    }
+}
